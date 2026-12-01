@@ -19,8 +19,8 @@ Live Site: https://protapi7.github.io/timesoflakshadweep/
 2. **Admin Portal**:
    - Direct access via **🔐 Admin Access** button or by visiting `#admin` in your browser.
    - **Default Login Credentials**:
-     - **Username**: `admin`
-     - **Password**: `mj@010701#`
+     - **Username**: `a`
+     - **Password**: `1`
    - **Full of Customizable Options**:
      - 📰 **Articles**: Write, format, upload images (auto-compressed), categorize, feature on hero, draft/publish.
      - 📑 **Custom Pages**: Add/edit static pages (About Us, Contact, Privacy, etc.) with menu toggles.
